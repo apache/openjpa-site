@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Asciidoctor 2.0.23">
+<meta name="description" content="Official User Guide for Apache OpenJPA.">
+<meta name="keywords" content="Apache OpenJPA, User Guide">
+<meta name="copyright" content="Copyright © 2006-2026 The Apache Software Foundation. All Rights Reserved.">
+<title>Apache OpenJPA 4.3.0 User&#8217;s Guide: Official User Guide for Apache OpenJPA.</title>
+<link rel="stylesheet" href="./css/multipage.css">
+<style>.toc-current{font-weight: bold;} .toc-root{font-family: "Open Sans","DejaVu Sans",sans-serif;
+                       font-size: 0.9em;} #content{display: flex; flex-direction: column; flex: 1 1 auto;}
+             .nav-footer{text-align: center; margin-top: auto;}
+             .nav-footer > p > a {white-space: nowrap;}</style>
+</head>
+<body id="jpa_4.3_DisableConversion" class="book toc2 toc-left">
+<div id="header">
+<h1>Apache OpenJPA 4.3.0 User&#8217;s Guide: Official User Guide for Apache OpenJPA.</h1>
+<div class="details">
+<span id="revdate">Published 2026-12-27T14:40:14Z.</span>
+<br><span id="revremark">The Apache Software Foundation</span>
+</div>
+<div id="toc" class="toc2">
+<div id="toctitle">Table of Contents</div>
+<p><span class="toc-root"><a href="manual.html">Apache OpenJPA 4.3.0 User&#8217;s Guide: Official User Guide for Apache OpenJPA.</a></span></p><ul class="sectlevel1">
+<li><a href="introduction.html">1. Introduction</a>
+</li>
+<li><a href="jpa_overview.html">2. Java Persistence API</a>
+</li>
+<li><a href="ref_guide.html">3. Reference Guide</a>
+</li>
+<li><a href="_appendices.html">4. Appendices</a>
+</li>
+<li><a href="migration_considerations.html">Appendix D: Migration Considerations</a>
+</li>
+<li><a href="jpa_4.3.html">OpenJPA 4.3.0</a>
+<ul class="sectlevel3">
+<li><a href="jpa_4.3_cdi_support.html">Entity listeners and attribute converters</a>
+</li>
+<li><a href="jpa_4.3_annotation_processor.html">Metamodel annotation processor registration</a>
+</li>
+<li><a href="jpa_4.3_MetamodelAttributeNameConstants.html">Attribute name constants in the generated metamodel</a>
+</li>
+<li><a href="jpa_4.3_CheckAndComment.html">Check constraints and comments in schema generation</a>
+</li>
+<li><a href="jpa_4.3_MetamodelQueryAndGraphFields.html">Named query and entity graph fields in the generated metamodel</a>
+</li>
+<li><a href="jpa_4.3_NonDeterministicConverters.html">Converters that convert the same value differently</a>
+</li>
+<li><a href="jpa_4.3_CallInTransactionExceptions.html">Exceptions of runInTransaction and callInTransaction</a>
+</li>
+<li><a href="jpa_4.3_SynchronizationTypeResourceLocal.html">createEntityManager(SynchronizationType) on a RESOURCE_LOCAL unit</a>
+</li>
+<li><a href="jpa_4.3_UnwrapAfterClose.html">EntityManager.unwrap after close</a>
+</li>
+<li><a href="jpa_4.3_PersistenceUnitUtilExceptions.html">Exceptions of PersistenceUnitUtil getClass, isInstance, getVersion and load</a>
+</li>
+<li><a href="jpa_4.3_CaseCoalesceJavaType.html">Java type of Criteria Case, SimpleCase and Coalesce expressions</a>
+</li>
+<li><a href="jpa_4.3_MetamodelConstantNames.html">Names of generated QUERY_ and MAPPING_ constants</a>
+</li>
+<li><a href="jpa_4.3_DisableConversion.html"><span class="toc-current">@Convert(disableConversion=true) and auto-apply converters</span></a>
+</li>
+<li><a href="jpa_4.3_XmlConverters.html">converter, convert and map-key-convert in orm.xml</a>
+</li>
+<li><a href="jpa_4.3_AutoApplyExclusions.html">Auto-apply converters and @Enumerated, @Temporal and embedded id attributes</a>
+</li>
+<li><a href="jpa_4.3_ConvertMapKeyAndValue.html">@Convert(attributeName="key"/"value") on a map</a>
+</li>
+<li><a href="jpa_4.3_GenerateSchemaDefaultAction.html">Persistence.generateSchema without a database action</a>
+</li>
+<li><a href="jpa_4.3_PersistenceXmlExtensionElements.html">Extension elements in persistence.xml</a>
+</li>
+<li><a href="jpa_4.3_QueryCacheModes.html">Cache modes of a query</a>
+</li>
+<li><a href="jpa_4.3_LeftJoinOn.html">ON condition of a LEFT JOIN</a>
+</li>
+<li><a href="jpa_4.3_EscapeTrimParameters.html">Input parameters as ESCAPE and TRIM character</a>
+</li>
+<li><a href="jpa_4.3_AvgPowerDouble.html">Result type of AVG and POWER</a>
+</li>
+<li><a href="jpa_4.3_EntityGraphSubgraphType.html">Type of an entity graph subgraph</a>
+</li>
+<li><a href="jpa_4.3_EntityGraphTreatedSubgraph.html">Types accepted for treated subgraphs</a>
+</li>
+<li><a href="jpa_4.3_TransactionTimeout.html">EntityTransaction timeout</a>
+</li>
+<li><a href="jpa_4.3_DatabaseActionValidate.html">Schema generation database action validate</a>
+</li>
+<li><a href="jpa_4.3_TreatPath.html">Criteria TREAT of a path</a>
+</li>
+<li><a href="jpa_4.3_QueryLockModeOutsideTransaction.html">Lock mode of a query outside a transaction</a>
+</li>
+<li><a href="jpa_4.3_ResultSetMappingLockModeAndType.html">Lock mode of @EntityResult and type of @ColumnResult</a>
+</li>
+<li><a href="jpa_4.3_TableIndexes.html">Indexes of secondary tables, collection tables, join tables and table generators</a>
+</li>
+<li><a href="jpa_4.3_FunctionInvocation.html">FUNCTION in JPQL</a>
+</li>
+<li><a href="jpa_4.3_IdVersionPath.html">ID and VERSION of a relationship path</a>
+</li>
+<li><a href="jpa_4.3_GeneratedIdInPrePersist.html">Generated primary keys in PrePersist callbacks</a>
+</li>
+<li><a href="jpa_4.3_StoredProcedureQuery.html">StoredProcedureQuery</a>
+</li>
+<li><a href="jpa_4.3_TruncateLoadScript.html">SchemaManager.truncate and the load script</a>
+</li>
+<li><a href="jpa_4.3_GeneratorNameDefaulting.html">Default generator names</a>
+</li>
+<li><a href="jpa_4.3_EntityJoins.html">Entity joins</a>
+</li>
+<li><a href="jpa_4.3_NamedEntityGraphElements.html">includeAllAttributes, subclassSubgraphs and nested subgraphs of named entity graphs</a>
+</li>
+<li><a href="jpa_4.3_NumericLiterals.html">Types of JPQL numeric literals</a>
+</li>
+<li><a href="jpa_4.3_AutoApplyPrimitivesAndCollections.html">Auto-apply converters and primitive attributes, element collections and maps</a>
+</li>
+<li><a href="jpa_4.3_ImmutableNamedEntityGraphs.html">Named entity graphs are immutable</a>
+</li>
+<li><a href="jpa_4.3_NamedEntityGraphsInMappingFiles.html">Named entity graphs in mapping files</a>
+</li>
+<li><a href="jpa_4.3_XmlForeignKeys.html">Standard foreign-key elements in mapping files</a>
+</li>
+<li><a href="jpa_4.3_ForeignKeyAnnotations.html">ForeignKey annotation in all places and foreign key definitions</a>
+</li>
+<li><a href="jpa_4.3_SynchronizeMappingsProperty.html">openjpa.jdbc.SynchronizeMappings in getProperties</a>
+</li>
+<li><a href="jpa_4.3_CollectionFetchJoinManagedEntities.html">Fetch join over a collection of managed entities</a>
+</li>
+<li><a href="jpa_4.3_PropertyAccessUnloadedFields.html">Instance variables of unloaded properties with property access</a>
+</li>
+<li><a href="jpa_4.3_MapsIdJoinColumns.html">Columns of an id attribute mapped by @MapsId</a>
+</li>
+<li><a href="jpa_4.3_DdlOptions.html">options of the schema generation annotations</a>
+</li>
+</ul>
+</li>
+<li><a href="jpa_4.2.html">OpenJPA 4.2.0</a>
+</li>
+<li><a href="jpa_3.2.html">OpenJPA 3.2.0</a>
+</li>
+<li><a href="jpa_2.3.html">OpenJPA 2.3.0</a>
+</li>
+<li><a href="jpa_2.2.html">OpenJPA 2.2.0</a>
+</li>
+<li><a href="jpa_2.0.html">OpenJPA 2.0.0</a>
+</li>
+</ul>
+</div>
+</div>
+<div id="content">
+<div class="sect3">
+<h4 id="jpa_4.3_DisableConversion"><a class="link" href="#jpa_4.3_DisableConversion">@Convert(disableConversion=true) and auto-apply converters</a></h4>
+<div class="paragraph">
+<p>As required by the specification, an auto-apply converter is no longer applied to an attribute annotated <code>@Convert(disableConversion=true)</code> (OPENJPA-3151).
+This also holds for a <code>@Convert</code> with <code>disableConversion=true</code> and an <code>attributeName</code> on the entity class or on an embedded attribute.
+Before, the annotation was ignored and the auto-apply converter of the attribute type was applied.
+The column of such an attribute now holds the unconverted value; existing rows that were written through the auto-apply converter must be migrated, or the annotation removed.</p>
+</div>
+<div class="ulist">
+<ul>
+</ul>
+</div>
+</div>
+<div class="paragraph nav-footer">
+<p>← Previous: <a href="jpa_4.3_MetamodelConstantNames.html">Names of generated QUERY_ and MAPPING_ constants</a> | ↑ Up: <a href="jpa_4.3.html">OpenJPA 4.3.0</a> | ⌂ Home: <a href="manual.html">Apache OpenJPA 4.3.0 User&#8217;s Guide: Official User Guide for Apache OpenJPA.</a> | Next: <a href="jpa_4.3_XmlConverters.html">converter, convert and map-key-convert in orm.xml</a> →</p>
+</div>
+</div>
+<div id="footer">
+<div id="footer-text">
+</div>
+</div>
+</body>
+</html>
