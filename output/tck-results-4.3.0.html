@@ -169,17 +169,18 @@ Oracle and Apache Derby.</p>
 <li>Organization: <a href="https://www.apache.org/">The Apache Software Foundation</a></li>
 <li>Product: Apache OpenJPA 4.3.0, <a href="downloads.html">downloads</a></li>
 <li>Specification: <a href="https://jakarta.ee/specifications/persistence/3.2/">Jakarta Persistence 3.2</a></li>
-<li>TCK: Jakarta Persistence TCK 3.2.0,
-  <a href="https://download.eclipse.org/jakartaee/persistence/3.2/jakarta-persistence-tck-3.2.0.zip">jakarta-persistence-tck-3.2.0.zip</a>,
-  SHA-256 <code>db74101c3f52f737f57804271ea9c845cb1941f2a0685284c54c4ad4fa1f05c7</code></li>
+<li>TCK: Jakarta Persistence TCK 3.2.1,
+  <a href="https://download.eclipse.org/jakartaee/persistence/3.2/jakarta-persistence-tck-3.2.1.zip">jakarta-persistence-tck-3.2.1.zip</a>,
+  SHA-256 <code>1d282675f43fa13cf8ab2537d6dbfb1e1c95f7b838ab7cdd053e185c363a6519</code></li>
 <li>TCK challenges: none</li>
 <li>Tested version: OpenJPA 4.3.0, built with Java 21 from the
   <a href="https://github.com/apache/openjpa/tree/4.3.0">4.3.0 tag</a> (commit
   <a href="https://github.com/apache/openjpa/commit/5608b632ccdc57aa916de4dc0888b4a38272868c"><code>5608b632c</code></a>)</li>
-<li>Runner: <code>openjpa-integration/tck/run-tck32.sh</code> of the 4.3.0 tag, GlassFish 8.0.0</li>
+<li>Runner: <code>openjpa-integration/tck/run-tck32.sh</code> of the 4.3.0 tag, updated for TCK 3.2.1 (commit
+  <a href="https://github.com/apache/openjpa/commit/ef2b2b19a131fdea0e2f7d3c3bc0cc9b1c77cc71"><code>ef2b2b19a</code></a>), GlassFish 8.0.0</li>
 <li>Java: Azul Zulu 21.0.13+1.2 (OpenJDK)</li>
 <li>OS: Ubuntu 26.04.1 LTS, x86_64 (GitHub-hosted runner, image <code>ubuntu-26.04</code> 20261214.36.1)</li>
-<li>Run: 2026-12-30, one full TCK run per database, <a href="https://github.com/apache/openjpa/actions/runs/52776519524">GitHub Actions run 52776519524</a></li>
+<li>Run: 2026-12-30, one full TCK run per database, <a href="https://github.com/apache/openjpa/actions/runs/52800922642">GitHub Actions run 52800922642</a></li>
 </ul>
 <h2 id="results">Results<a class="headerlink" href="#results" title="Permalink">&para;</a></h2>
 <p>Each run has 2135 tests: 2134 in the first step of the TCK (<code>persistence-tests-1</code>) and 1 in the second
@@ -204,7 +205,7 @@ Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669229">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52800922642/job/163439109895">job</a></td>
 </tr>
 <tr>
 <td>MySQL</td>
@@ -213,7 +214,7 @@ Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669113">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52800922642/job/163439110274">job</a></td>
 </tr>
 <tr>
 <td>MariaDB</td>
@@ -222,7 +223,7 @@ Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669178">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52800922642/job/163439109850">job</a></td>
 </tr>
 <tr>
 <td>Apache Derby</td>
@@ -231,7 +232,7 @@ Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669260">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52800922642/job/163439109891">job</a></td>
 </tr>
 <tr>
 <td>Microsoft SQL Server</td>
@@ -240,7 +241,7 @@ Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669154">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52800922642/job/163439109960">job</a></td>
 </tr>
 <tr>
 <td>Oracle Database Free</td>
@@ -249,7 +250,7 @@ Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669140">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52800922642/job/163439109898">job</a></td>
 </tr>
 </tbody>
 </table>
@@ -260,6 +261,8 @@ a sequence return without testing anything; the TCK counts them as passed.</p>
 <li>The databases ran in Docker on the runner (images <code>postgres:15</code>, <code>mysql:8.4.8</code>, <code>mariadb:12.3</code>,
   <code>mcr.microsoft.com/mssql/server:2017-CU12-ubuntu</code>, <code>gvenzl/oracle-free:23-slim</code>); Derby is the network server
   bundled with GlassFish.</li>
+<li>OpenJPA 4.3.0 also passes the TCK 3.2.0 on the same databases, with the same number of tests,
+  <a href="https://github.com/apache/openjpa/actions/runs/52776519524">GitHub Actions run 52776519524</a>.</li>
 </ul>
         </article>
 
