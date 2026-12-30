@@ -1,0 +1,980 @@
+<!doctype html>
+<!--
+    Licensed to the Apache Software Foundation (ASF) under one or more
+    contributor license agreements.  See the NOTICE file distributed with
+    this work for additional information regarding copyright ownership.
+    The ASF licenses this file to You under the Apache License, Version 2.0
+    (the "License"); you may not use this file except in compliance with
+    the License.
+
+         https://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Apache OpenJPA - Downloads Archive</title>
+    <meta name="description" content="OpenJPA Download Archive These releases are superseded and are listed for reference. New applications should use a current release. The files are served from the Apache archive; see Verifying Releases for how to check them. Older releases have SHA-1 or MD5 instead of SHA-512 checksums, and the first ones have …">
+
+    <!-- Favicons -->
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="icon" type="image/png" href="images/openjpa-logo.png">
+
+    <!-- Primary stylesheets (all local, SRI-protected) -->
+    <link href="theme/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous"
+          integrity="">
+    <link href="theme/css/bootstrap-icons.css" rel="stylesheet">
+    <link href="theme/css/custom.css" rel="stylesheet">
+    <link href="theme/css/highlight.css" rel="stylesheet">
+</head>
+<body class="site-body">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="site-header sticky-top">
+        <nav class="navbar navbar-expand-lg container-xxl" aria-label="Main navigation">
+            <div class="navbar-brand-wrap me-2">
+                <a class="navbar-brand nav-home text-logo" href="./" aria-label="Apache OpenJPA home">
+                    <span class="text-logo-name">Open<span class="text-logo-strong">JPA</span></span>
+                </a>
+            </div>
+
+            <button class="navbar-toggler order-lg-3" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <i class="bi bi-list" aria-hidden="true"></i>
+            </button>
+
+            <div class="collapse navbar-collapse order-lg-2" id="primaryNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="overview.html">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quick-start.html">Quick Start</a></li>
+                    <li class="nav-item"><a class="nav-link" href="documentation.html">Documentation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="downloads.html">Downloads</a></li>
+                    <li class="nav-item"><a class="nav-link" href="community.html">Community</a></li>
+                    <li class="nav-item"><a class="nav-link" href="development.html">Development</a></li>
+                </ul>
+                <ul class="navbar-nav d-flex align-items-center">
+                    <li class="nav-item search-wrap me-2 d-none d-md-block">
+                        <div class="position-relative">
+                            <i class="bi bi-search search-icon" aria-hidden="true"></i>
+                            <input class="form-control form-control-sm site-search" type="search"
+                                   placeholder="Search docs..." aria-label="Search documentation"
+                                   autocomplete="off" spellcheck="false">
+                        </div>
+                        <div class="search-results shadow" hidden></div>
+                    </li>
+                    <li class="nav-item d-none d-md-block">
+                        <a class="nav-link" href="https://github.com/apache/openjpa" target="_blank"
+                           rel="noopener noreferrer" aria-label="GitHub repository">
+                            <i class="bi bi-github" aria-hidden="true"></i><span class="visually-hidden">GitHub</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <a href="https://www.apache.org/" class="asf-badge d-none d-lg-inline-flex order-lg-4 ms-3"
+               rel="noopener noreferrer">
+                <img src="https://www.apache.org/img/asf_logo.png" alt="The Apache Software Foundation"
+                     width="120" height="auto">
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main layout -->
+    <div class="container-xxl site-container">
+<div class="bd-layout">
+    <aside class="bd-sidebar" aria-label="Page navigation">
+        <button class="btn btn-link sidebar-collapse-btn d-lg-none" type="button"
+                data-bs-toggle="collapse" data-bs-target="#sidebarNav" aria-expanded="false"
+                aria-controls="sidebarNav">
+            <i class="bi bi-layout-text-sidebar-reverse me-2" aria-hidden="true"></i>Contents
+        </button>
+        <nav class="collapse d-lg-block sidebar-nav" id="sidebarNav" aria-label="Sidebar">
+            <div class="sidebar-group">
+                <span class="sidebar-heading">Quick Start</span>
+                <ul class="list-unstyled">
+                    <li><a class="sidebar-link" href="quick-start.html">Quick Start Guide</a></li>
+                    <li><a class="sidebar-link" href="getting-started.html">Getting Started</a></li>
+                    <li><a class="sidebar-link" href="samples.html">Samples</a></li>
+                    <li><a class="sidebar-link" href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-group">
+                <span class="sidebar-heading">Documentation</span>
+                <ul class="list-unstyled">
+                    <li><a class="sidebar-link" href="documentation.html">Manuals &amp; Guides</a></li>
+                    <li><a class="sidebar-link" href="overview.html">Overview</a></li>
+                    <li><a class="sidebar-link" href="performance-guide.html">Performance Guide</a></li>
+                    <li><a class="sidebar-link" href="migration-tool.html">Migration Tool</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-group">
+                <span class="sidebar-heading">Downloads</span>
+                <ul class="list-unstyled">
+                    <li><a class="sidebar-link" href="downloads.html">Releases</a></li>
+                    <li><a class="sidebar-link" href="downloads-nightly.html">Nightly Builds</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-group">
+                <span class="sidebar-heading">Community</span>
+                <ul class="list-unstyled">
+                    <li><a class="sidebar-link" href="community.html">Community</a></li>
+                    <li><a class="sidebar-link" href="mailing-lists.html">Mailing Lists</a></li>
+                    <li><a class="sidebar-link" href="source-code.html">Source Code</a></li>
+                    <li><a class="sidebar-link" href="https://issues.apache.org/jira/browse/OPENJPA">Issue Tracker</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-group">
+                <span class="sidebar-heading">Development</span>
+                <ul class="list-unstyled">
+                    <li><a class="sidebar-link" href="development.html">Development</a></li>
+                    <li><a class="sidebar-link" href="building.html">Building</a></li>
+                    <li><a class="sidebar-link" href="testing.html">Testing</a></li>
+                    <li><a class="sidebar-link" href="release-management.html">Release Management</a></li>
+                </ul>
+            </div>
+        </nav>
+    </aside>
+
+    <main id="main-content" class="bd-main" tabindex="-1">
+        <nav aria-label="breadcrumb" class="bd-breadcrumb mb-3">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="./"><i class="bi bi-house-door-fill me-1" aria-hidden="true"></i>Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Downloads Archive</li>
+            </ol>
+        </nav>
+
+        <div class="d-flex align-items-start justify-content-between gap-3 flex-wrap">
+            <h1 class="page-title mb-0">Downloads Archive</h1>
+            <a class="edit-github"
+               href="https://github.com/apache/openjpa-site/blob/main/content/downloads-archive.md"
+               target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-pencil-square me-1" aria-hidden="true"></i>Edit on GitHub
+            </a>
+        </div>
+
+        <article class="page-content">
+            <h1 id="openjpa-download-archive">OpenJPA Download Archive</h1>
+<p>These releases are superseded and are listed for reference. New applications should use a
+<a href="downloads.html">current release</a>. The files are served from the
+<a href="https://archive.apache.org/dist/openjpa/">Apache archive</a>; see
+<a href="downloads.html#verifying-releases">Verifying Releases</a> for how to check them. Older releases have SHA-1 or MD5
+instead of SHA-512 checksums, and the first ones have none.</p>
+<h2 id="openjpa-42x-releases">OpenJPA 4.2.x Releases<a class="headerlink" href="#openjpa-42x-releases" title="Permalink">&para;</a></h2>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 4.2.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.2.0/apache-openjpa-4.2.0-binary.zip">apache-openjpa-4.2.0-binary.zip</a></td>
+<td>2026-11-20</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.2.0/apache-openjpa-4.2.0-binary.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.2.0/apache-openjpa-4.2.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 4.2.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.2.0/openjpa-parent-4.2.0-source-release.zip">openjpa-parent-4.2.0-source-release.zip</a></td>
+<td>2026-11-20</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.2.0/openjpa-parent-4.2.0-source-release.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.2.0/openjpa-parent-4.2.0-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 4.2.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/4.2.0/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2026-11-20</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 4.2.0 TCK Results</td>
+<td><a href="tck-results-4.2.0.html">Jakarta Persistence 3.2 TCK</a></td>
+<td>2026-11-20</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="openjpa-41x-releases">OpenJPA 4.1.x Releases<a class="headerlink" href="#openjpa-41x-releases" title="Permalink">&para;</a></h2>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 4.1.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.1.0/apache-openjpa-4.1.0-binary.zip">apache-openjpa-4.1.0-binary.zip</a></td>
+<td>2025-03-24</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.1.0/apache-openjpa-4.1.0-binary.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.1.0/apache-openjpa-4.1.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 4.1.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.1.0/openjpa-parent-4.1.0-source-release.zip">openjpa-parent-4.1.0-source-release.zip</a></td>
+<td>2025-03-24</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.1.0/openjpa-parent-4.1.0-source-release.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.1.0/openjpa-parent-4.1.0-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 4.1.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/4.1.0/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2025-03-24</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="openjpa-40x-releases">OpenJPA 4.0.x Releases<a class="headerlink" href="#openjpa-40x-releases" title="Permalink">&para;</a></h2>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 4.0.1 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.1/apache-openjpa-4.0.1-binary.zip">apache-openjpa-4.0.1-binary.zip</a></td>
+<td>2024-09-23</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.1/apache-openjpa-4.0.1-binary.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.1/apache-openjpa-4.0.1-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 4.0.1 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.1/openjpa-parent-4.0.1-source-release.zip">openjpa-parent-4.0.1-source-release.zip</a></td>
+<td>2024-09-23</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.1/openjpa-parent-4.0.1-source-release.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.1/openjpa-parent-4.0.1-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 4.0.1 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/4.0.1/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2024-09-23</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 4.0.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.0/apache-openjpa-4.0.0-binary.zip">apache-openjpa-4.0.0-binary.zip</a></td>
+<td>2024-02-02</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.0/apache-openjpa-4.0.0-binary.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.0/apache-openjpa-4.0.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 4.0.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.0/openjpa-parent-4.0.0-source-release.zip">openjpa-parent-4.0.0-source-release.zip</a></td>
+<td>2024-02-02</td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.0/openjpa-parent-4.0.0-source-release.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/4.0.0/openjpa-parent-4.0.0-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 4.0.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/4.0.0/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2024-02-02</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="openjpa-3x-releases">OpenJPA 3.x Releases<a class="headerlink" href="#openjpa-3x-releases" title="Permalink">&para;</a></h2>
+<p>These releases raised the minimum Java version to Java 8 and implement most of
+<a href="https://jcp.org/en/jsr/detail?id=338">JSR-338 Java Persistence 2.2</a> features.</p>
+<h3 id="32x-releases">3.2.x Releases<a class="headerlink" href="#32x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 3.2.2 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.2.2/apache-openjpa-3.2.2-binary.zip">apache-openjpa-3.2.2-binary.zip</a></td>
+<td>2022-03-16</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.2.2/apache-openjpa-3.2.2-binary.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.2.2/apache-openjpa-3.2.2-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 3.2.2 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.2.2/apache-openjpa-3.2.2-source.zip">apache-openjpa-3.2.2-source.zip</a></td>
+<td>2022-03-16</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.2.2/apache-openjpa-3.2.2-source.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.2.2/apache-openjpa-3.2.2-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 3.2.2 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/3.2.2/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2022-03-16</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="31x-releases">3.1.x Releases<a class="headerlink" href="#31x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 3.1.2 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.1.2/apache-openjpa-3.1.2-binary.zip">apache-openjpa-3.1.2-binary.zip</a></td>
+<td>2020-07-07</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.1.2/apache-openjpa-3.1.2-binary.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.1.2/apache-openjpa-3.1.2-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 3.1.2 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.1.2/openjpa-parent-3.1.2-source-release.zip">openjpa-parent-3.1.2-source-release.zip</a></td>
+<td>2020-07-07</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.1.2/openjpa-parent-3.1.2-source-release.zip.sha512">SHA-512</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.1.2/openjpa-parent-3.1.2-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 3.1.2 Release Notes</td>
+<td><a href="https://openjpa.apache.org/openjpa-3.1.x.html#changes-in-openjpa-312">RELEASE-NOTES.html</a></td>
+<td>2020-07-07</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="30x-releases">3.0.x Releases<a class="headerlink" href="#30x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 3.0.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.0.0/apache-openjpa-3.0.0-binary.zip">apache-openjpa-3.0.0-binary.zip</a></td>
+<td>2018-06-12</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.0.0/apache-openjpa-3.0.0-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.0.0/apache-openjpa-3.0.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 3.0.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.0.0//openjpa-parent-3.0.0-source-release.zip">openjpa-parent-3.0.0-source-release.zip</a></td>
+<td>2018-06-12</td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.0.0/openjpa-parent-3.0.0-source-release.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/3.0.0/openjpa-parent-3.0.0-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 3.0.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/openjpa-3.0.x.html#changes-in-openjpa-300">RELEASE-NOTES.html</a></td>
+<td>2018-06-12</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="openjpa-2x-releases">OpenJPA 2.x Releases<a class="headerlink" href="#openjpa-2x-releases" title="Permalink">&para;</a></h2>
+<p>These releases implement the <a href="https://jcp.org/en/jsr/detail?id=317">JSR-317 Java Persistence 2.0</a>
+ specification and pass the JPA 2.0 TCK.</p>
+<h3 id="24x-releases">2.4.x Releases<a class="headerlink" href="#24x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 2.4.3 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.3/apache-openjpa-2.4.3-binary.zip">apache-openjpa-2.4.3-binary.zip</a></td>
+<td>2018-06-12</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.3/apache-openjpa-2.4.3-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.3/apache-openjpa-2.4.3-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.4.3 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.3/openjpa-parent-2.4.3-source-release.zip">openjpa-parent-2.4.3-source-release.zip</a></td>
+<td>2018-06-12</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.3/openjpa-parent-2.4.3-source-release.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.3/openjpa-parent-2.4.3-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.4.3 Release Notes</td>
+<td><a href="https://openjpa.apache.org/openjpa-2.4.x.html#changes-in-openjpa-243">RELEASE-NOTES.html</a></td>
+<td>2018-06-12</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 2.4.2 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.2/apache-openjpa-2.4.2-binary.zip">apache-openjpa-2.4.2-binary.zip</a></td>
+<td>2017-01-03</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.2/apache-openjpa-2.4.2-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.2/apache-openjpa-2.4.2-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.4.2 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.2/openjpa-parent-2.4.2-source-release.zip">openjpa-parent-2.4.2-source-release.zip</a></td>
+<td>2017-01-03</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.2/openjpa-parent-2.4.2-source-release.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.2/openjpa-parent-2.4.2-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.4.2 Release Notes</td>
+<td><a href="https://openjpa.apache.org/openjpa-2.4.x.html#changes-in-openjpa-242">RELEASE-NOTES.html</a></td>
+<td>2017-01-03</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 2.4.1 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.1/apache-openjpa-2.4.1-binary.zip">apache-openjpa-2.4.1-binary.zip</a></td>
+<td>2016-02-21</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.1/apache-openjpa-2.4.1-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.1/apache-openjpa-2.4.1-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.4.1 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.1/openjpa-parent-2.4.1-source-release.zip">openjpa-parent-2.4.1-source-release.zip</a></td>
+<td>2016-02-21</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.1/openjpa-parent-2.4.1-source-release.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.4.1/openjpa-parent-2.4.1-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.4.1 Release Notes</td>
+<td><a href="https://openjpa.apache.org/openjpa-2.4.x.html#changes-in-openjpa-241">RELEASE-NOTES.html</a></td>
+<td>2016-02-21</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="23x-releases">2.3.x Releases<a class="headerlink" href="#23x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 2.3.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.3.0/apache-openjpa-2.3.0-binary.zip">apache-openjpa-2.3.0-binary.zip</a></td>
+<td>2013-11-25</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.3.0/apache-openjpa-2.3.0-binary.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.3.0/apache-openjpa-2.3.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.3.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.3.0/apache-openjpa-2.3.0-source.zip">apache-openjpa-2.3.0-source.zip</a></td>
+<td>2013-11-25</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.3.0/apache-openjpa-2.3.0-source.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.3.0/apache-openjpa-2.3.0-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.3.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/2.3.0/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2013-11-25</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="22x-releases">2.2.x Releases<a class="headerlink" href="#22x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 2.2.2 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.2/apache-openjpa-2.2.2-binary.zip">apache-openjpa-2.2.2-binary.zip</a></td>
+<td>2013-04-22</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.2/apache-openjpa-2.2.2-binary.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.2/apache-openjpa-2.2.2-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.2.2 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.2/apache-openjpa-2.2.2-source.zip">apache-openjpa-2.2.2-source.zip</a></td>
+<td>2013-04-22</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.2/apache-openjpa-2.2.2-source.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.2/apache-openjpa-2.2.2-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.2.2 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/2.2.2/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2013-04-22</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 2.2.1 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.1/apache-openjpa-2.2.1-binary.zip">apache-openjpa-2.2.1-binary.zip</a></td>
+<td>2012-11-01</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.1/apache-openjpa-2.2.1-binary.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.1/apache-openjpa-2.2.1-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.2.1 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.1/apache-openjpa-2.2.1-source.zip">apache-openjpa-2.2.1-source.zip</a></td>
+<td>2012-11-01</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.1/apache-openjpa-2.2.1-source.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.1/apache-openjpa-2.2.1-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.2.1 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/2.2.1/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2012-11-01</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 2.2.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.0/apache-openjpa-2.2.0-binary.zip">apache-openjpa-2.2.0-binary.zip</a> <a href="#missing-asm">(**)</a></td>
+<td>2012-02-20</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.0/apache-openjpa-2.2.0-binary.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.0/apache-openjpa-2.2.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.2.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.0/apache-openjpa-2.2.0-source.zip">apache-openjpa-2.2.0-source.zip</a></td>
+<td>2012-02-20</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.0/apache-openjpa-2.2.0-source.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.2.0/apache-openjpa-2.2.0-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.2.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/2.2.0/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2012-02-20</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="21x-releases">2.1.x Releases<a class="headerlink" href="#21x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 2.1.1 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.1/apache-openjpa-2.1.1-binary.zip">apache-openjpa-2.1.1-binary.zip</a></td>
+<td>2011-07-25</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.1/apache-openjpa-2.1.1-binary.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.1/apache-openjpa-2.1.1-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.1.1 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.1/apache-openjpa-2.1.1-source.zip">apache-openjpa-2.1.1-source.zip</a></td>
+<td>2011-07-25</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.1/apache-openjpa-2.1.1-source.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.1/apache-openjpa-2.1.1-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.1.1 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/2.1.1/apache-openjpa-2.1.1/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2011-07-25</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 2.1.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.0/apache-openjpa-2.1.0-binary.zip">apache-openjpa-2.1.0-binary.zip</a></td>
+<td>2011-02-21</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.0/apache-openjpa-2.1.0-binary.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.0/apache-openjpa-2.1.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.1.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.0/apache-openjpa-2.1.0-source.zip">apache-openjpa-2.1.0-source.zip</a></td>
+<td>2011-02-21</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.0/apache-openjpa-2.1.0-source.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.1.0/apache-openjpa-2.1.0-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.1.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/2.1.0/apache-openjpa-2.1.0/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2011-02-21</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="20x-releases">2.0.x Releases<a class="headerlink" href="#20x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 2.0.1 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.1/apache-openjpa-2.0.1-binary.zip">apache-openjpa-2.0.1-binary.zip</a></td>
+<td>2010-08-30</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.1/apache-openjpa-2.0.1-binary.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.1/apache-openjpa-2.0.1-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.0.1 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.1/apache-openjpa-2.0.1-source.zip">apache-openjpa-2.0.1-source.zip</a></td>
+<td>2010-08-30</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.1/apache-openjpa-2.0.1-source.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.1/apache-openjpa-2.0.1-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.0.1 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/2.0.1/apache-openjpa-2.0.1/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2010-08-30</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 2.0.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.0/apache-openjpa-2.0.0-binary.zip">apache-openjpa-2.0.0-binary.zip</a></td>
+<td>2010-04-22</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.0/apache-openjpa-2.0.0-binary.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.0/apache-openjpa-2.0.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.0.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.0/apache-openjpa-2.0.0-source.zip">apache-openjpa-2.0.0-source.zip</a></td>
+<td>2010-04-22</td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.0/apache-openjpa-2.0.0-source.zip.md5">MD5</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/2.0.0/apache-openjpa-2.0.0-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 2.0.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/2.0.0/apache-openjpa-2.0.0/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2010-04-22</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="openjpa-1x-releases">OpenJPA 1.x Releases<a class="headerlink" href="#openjpa-1x-releases" title="Permalink">&para;</a></h2>
+<p>These releases implement the <a href="https://jcp.org/en/jsr/detail?id=220">JSR-220 Java Persistence 1.0</a>
+ specification and pass the Sun JPA 1.0b Technology Compatibility Kit.</p>
+<h3 id="12x-releases">1.2.x Releases<a class="headerlink" href="#12x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 1.2.3 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.3/apache-openjpa-1.2.3-binary.zip">apache-openjpa-1.2.3-binary.zip</a></td>
+<td>2013-04-17</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.3/apache-openjpa-1.2.3-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.3/apache-openjpa-1.2.3-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.3 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.3/apache-openjpa-1.2.3-source.zip">apache-openjpa-1.2.3-source.zip</a></td>
+<td>2013-04-17</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.3/apache-openjpa-1.2.3-source.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.3/apache-openjpa-1.2.3-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.3 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.2.3/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2013-04-17</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.2 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.2/apache-openjpa-1.2.2-binary.zip">apache-openjpa-1.2.2-binary.zip</a></td>
+<td>2010-01-18</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.2/apache-openjpa-1.2.2-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.2/apache-openjpa-1.2.2-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.2 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.2/apache-openjpa-1.2.2-source.zip">apache-openjpa-1.2.2-source.zip</a></td>
+<td>2010-01-18</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.2/apache-openjpa-1.2.2-source.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.2/apache-openjpa-1.2.2-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.2 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.2.2/apache-openjpa-1.2.2/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2010-01-18</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.1 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.1/apache-openjpa-1.2.1-binary.zip">apache-openjpa-1.2.1-binary.zip</a></td>
+<td>2009-03-18</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.1/apache-openjpa-1.2.1-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.1/apache-openjpa-1.2.1-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.1 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.1/apache-openjpa-1.2.1-source.zip">apache-openjpa-1.2.1-source.zip</a></td>
+<td>2009-03-18</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.1/apache-openjpa-1.2.1-source.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.1/apache-openjpa-1.2.1-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.1 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.2.1/apache-openjpa-1.2.1/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2009-03-18</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.0/apache-openjpa-1.2.0-binary.zip">apache-openjpa-1.2.0-binary.zip</a></td>
+<td>2008-08-14</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.0/apache-openjpa-1.2.0-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.0/apache-openjpa-1.2.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.0/apache-openjpa-1.2.0-source.zip">apache-openjpa-1.2.0-source.zip</a></td>
+<td>2008-08-14</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.0/apache-openjpa-1.2.0-source.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.2.0/apache-openjpa-1.2.0-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.2.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.2.0/apache-openjpa-1.2.0/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2008-08-14</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="11x-releases">1.1.x Releases<a class="headerlink" href="#11x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 1.1.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.1.0/apache-openjpa-1.1.0-binary.zip">apache-openjpa-1.1.0-binary.zip</a></td>
+<td>2008-05-22</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.1.0/apache-openjpa-1.1.0-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.1.0/apache-openjpa-1.1.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.1.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.1.0/apache-openjpa-1.1.0-source.zip">apache-openjpa-1.1.0-source.zip</a></td>
+<td>2008-05-22</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.1.0/apache-openjpa-1.1.0-source.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.1.0/apache-openjpa-1.1.0-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.1.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.1.0/apache-openjpa-1.1.0/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2008-05-22</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="10x-releases">1.0.x Releases<a class="headerlink" href="#10x-releases" title="Permalink">&para;</a></h3>
+<table class="table table-striped table-bordered downloads-table">
+<thead>
+<tr><th>Release</th><th>Download</th><th>Release Date</th><th>Checksum</th><th>Signature</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenJPA 1.0.4 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.4/apache-openjpa-1.0.4-binary.zip">apache-openjpa-1.0.4-binary.zip</a></td>
+<td>2010-01-18</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.4/apache-openjpa-1.0.4-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.4/apache-openjpa-1.0.4-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.4 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.4/apache-openjpa-1.0.4-source.zip">apache-openjpa-1.0.4-source.zip</a></td>
+<td>2010-01-18</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.4/apache-openjpa-1.0.4-source.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.4/apache-openjpa-1.0.4-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.4 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.0.4/apache-openjpa-1.0.4/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2010-01-18</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.3 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.3/apache-openjpa-1.0.3-binary.zip">apache-openjpa-1.0.3-binary.zip</a></td>
+<td>2008-07-23</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.3/apache-openjpa-1.0.3-binary.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.3/apache-openjpa-1.0.3-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.3 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.3/apache-openjpa-1.0.3-source.zip">apache-openjpa-1.0.3-source.zip</a></td>
+<td>2008-07-23</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.3/apache-openjpa-1.0.3-source.zip.sha1">SHA-1</a></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.3/apache-openjpa-1.0.3-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.3 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.0.3/apache-openjpa-1.0.3/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2008-07-23</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.2 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.2/apache-openjpa-1.0.2-binary.zip">apache-openjpa-1.0.2-binary.zip</a></td>
+<td>2008-02-18</td>
+<td></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.2/apache-openjpa-1.0.2-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.2 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.2/apache-openjpa-1.0.2-source.zip">apache-openjpa-1.0.2-source.zip</a></td>
+<td>2008-02-18</td>
+<td></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.2/apache-openjpa-1.0.2-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.2 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.0.2/apache-openjpa-1.0.2/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2008-02-18</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.1 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.1/apache-openjpa-1.0.1-binary.zip">apache-openjpa-1.0.1-binary.zip</a></td>
+<td>2007-11-09</td>
+<td></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.1/apache-openjpa-1.0.1-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.1 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.1/apache-openjpa-1.0.1-source.zip">apache-openjpa-1.0.1-source.zip</a></td>
+<td>2007-11-09</td>
+<td></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.1/apache-openjpa-1.0.1-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.1 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.0.1/apache-openjpa-1.0.1/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2007-11-09</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.0 Binary</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.0/apache-openjpa-1.0.0-binary.zip">apache-openjpa-1.0.0-binary.zip</a></td>
+<td>2007-08-28</td>
+<td></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.0/apache-openjpa-1.0.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.0 Source</td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.0/apache-openjpa-1.0.0-source.zip">apache-openjpa-1.0.0-source.zip</a></td>
+<td>2007-08-28</td>
+<td></td>
+<td><a href="https://archive.apache.org/dist/openjpa/1.0.0/apache-openjpa-1.0.0-source.zip.asc">PGP</a></td>
+</tr>
+<tr>
+<td>OpenJPA 1.0.0 Release Notes</td>
+<td><a href="https://openjpa.apache.org/builds/1.0.0/apache-openjpa-1.0.0/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+<td>2007-08-28</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="missing-asm">Missing ASM<a class="headerlink" href="#missing-asm" title="Permalink">&para;</a></h2>
+<p><strong>(**)</strong> asm-3.2.jar can be found from <a href="https://search.maven.org/remotecontent?filepath=asm/asm/3.2/asm-3.2.jar">https://search.maven.org/remotecontent?filepath=asm/asm/3.2/asm-3.2.jar</a>.</p>
+        </article>
+
+        <nav class="bd-pagination" aria-label="Page navigation">
+            <a href="domain-model-browser.html" class="bd-page-card prev">
+                <span class="bd-page-label"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Previous</span>
+                <span class="bd-page-title">Domain Model Browser</span>
+            </a>
+            <a href="downloads-nightly.html" class="bd-page-card next text-end">
+                <span class="bd-page-label">Next<i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></span>
+                <span class="bd-page-title">Downloads</span>
+            </a>
+        </nav>
+    </main>
+
+    <aside class="bd-toc" aria-label="Table of contents">
+        <div class="bd-toc-title">
+            <i class="bi bi-list-ul me-2" aria-hidden="true"></i>
+            <span>On This Page</span>
+        </div>
+        <div class="toc-content">
+            <div id="toc"><ul><li><a class="toc-href" href="#openjpa-download-archive" title="OpenJPA Download Archive">OpenJPA Download Archive</a><ul><li><a class="toc-href" href="#openjpa-42x-releases" title="OpenJPA 4.2.x Releases">OpenJPA 4.2.x Releases</a></li><li><a class="toc-href" href="#openjpa-41x-releases" title="OpenJPA 4.1.x Releases">OpenJPA 4.1.x Releases</a></li><li><a class="toc-href" href="#openjpa-40x-releases" title="OpenJPA 4.0.x Releases">OpenJPA 4.0.x Releases</a></li><li><a class="toc-href" href="#openjpa-3x-releases" title="OpenJPA 3.x Releases">OpenJPA 3.x Releases</a><ul><li><a class="toc-href" href="#32x-releases" title="3.2.x Releases">3.2.x Releases</a></li><li><a class="toc-href" href="#31x-releases" title="3.1.x Releases">3.1.x Releases</a></li><li><a class="toc-href" href="#30x-releases" title="3.0.x Releases">3.0.x Releases</a></li></ul></li><li><a class="toc-href" href="#openjpa-2x-releases" title="OpenJPA 2.x Releases">OpenJPA 2.x Releases</a><ul><li><a class="toc-href" href="#24x-releases" title="2.4.x Releases">2.4.x Releases</a></li><li><a class="toc-href" href="#23x-releases" title="2.3.x Releases">2.3.x Releases</a></li><li><a class="toc-href" href="#22x-releases" title="2.2.x Releases">2.2.x Releases</a></li><li><a class="toc-href" href="#21x-releases" title="2.1.x Releases">2.1.x Releases</a></li><li><a class="toc-href" href="#20x-releases" title="2.0.x Releases">2.0.x Releases</a></li></ul></li><li><a class="toc-href" href="#openjpa-1x-releases" title="OpenJPA 1.x Releases">OpenJPA 1.x Releases</a><ul><li><a class="toc-href" href="#12x-releases" title="1.2.x Releases">1.2.x Releases</a></li><li><a class="toc-href" href="#11x-releases" title="1.1.x Releases">1.1.x Releases</a></li><li><a class="toc-href" href="#10x-releases" title="1.0.x Releases">1.0.x Releases</a></li></ul></li><li><a class="toc-href" href="#missing-asm" title="Missing ASM">Missing ASM</a></li></ul></li></ul></div>
+        </div>
+    </aside>
+</div>
+    </div>
+
+    <!-- Footer (ASF mandated links preserved) -->
+    <footer class="site-footer mt-5">
+        <div class="container-xxl">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <a href="https://www.apache.org/">
+                        <img src="https://www.apache.org/img/asf_logo.png" alt="Apache Software Foundation"
+                             style="max-height:2.5rem;width:auto;">
+                    </a>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Community</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-1"><a class="footer-link" href="https://community.apache.org/">Get Involved</a></li>
+                        <li class="mb-1"><a class="footer-link" href="https://github.com/apache/openjpa">GitHub</a></li>
+                        <li class="mb-1"><a class="footer-link" href="https://issues.apache.org/jira/browse/OPENJPA">Issue Tracker</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Download</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-1"><a class="footer-link" href="downloads.html">Binary Distributions</a></li>
+                        <li class="mb-1"><a class="footer-link" href="https://archive.apache.org/dist/openjpa/">Source Distributions</a></li>
+                        <li class="mb-1"><a class="footer-link" href="https://archive.apache.org/dist/openjpa/KEYS">KEYS</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Legal</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-1"><a class="footer-link" href="license.html">License</a></li>
+                        <li class="mb-1"><a class="footer-link" href="https://privacy.apache.org/policies/privacy-policy-public.html">Privacy</a></li>
+                        <li class="mb-1"><a class="footer-link" href="https://www.apache.org/foundation/marks/">Trademarks</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-1"><a class="footer-link" href="https://www.apache.org/security/">Security</a></li>
+                        <li class="mb-1"><a class="footer-link" href="https://www.apache.org/foundation/sponsorship.html">Sponsorship</a></li>
+                        <li class="mb-1"><a class="footer-link" href="https://www.apache.org/foundation/thanks.html">Thanks</a></li>
+                        <li class="mb-1"><a class="footer-link" href="https://www.apache.org/events/current-event.html">Apache Events</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-hr">
+            <div class="row footer-legal">
+                <div class="col-12">
+                    <p class="mb-1">
+                        Copyright &copy; 2026 The Apache Software Foundation, Licensed under the
+                        <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a>.
+                    </p>
+                    <p class="mb-0 text-muted small">
+                        Apache, the Apache feather logo, and Apache OpenJPA are trademarks or registered trademarks of
+                        The Apache Software Foundation in the United States and/or other countries.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local, SRI-protected scripts -->
+    <script src="theme/js/bootstrap.bundle.min.js" crossorigin="anonymous"
+            integrity=""></script>
+    <script src="theme/js/highlight/highlight.js" defer></script>
+    <script src="theme/js/doc-enhancements.js" defer></script>
+</body>
+</html>
