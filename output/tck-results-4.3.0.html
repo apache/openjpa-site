@@ -20,7 +20,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Apache OpenJPA - OpenJPA 4.3.0 TCK Results</title>
-    <meta name="description" content="Jakarta Persistence 3.2 TCK Results for OpenJPA 4.3.0 The Jakarta Persistence 3.2 TCK run for Apache OpenJPA 4.3.0 finished without failures or errors on PostgreSQL, MySQL, MariaDB, Microsoft SQL Server, Oracle and Apache Derby. Summary¶ Product: Apache OpenJPA 4.3.0, downloads Specification: Jakarta …">
+    <meta name="description" content="Jakarta Persistence 3.2 TCK Results for OpenJPA 4.3.0 Apache OpenJPA 4.3.0 passes the Jakarta Persistence 3.2 TCK on PostgreSQL, MySQL, MariaDB, Microsoft SQL Server, Oracle and Apache Derby. Summary¶ Product: Apache OpenJPA 4.3.0, downloads Specification: Jakarta Persistence 3.2 TCK: Jakarta Persistence …">
 
     <!-- Favicons -->
     <link rel="shortcut icon" href="favicon.ico">
@@ -162,8 +162,8 @@
 
         <article class="page-content">
             <h1 id="jakarta-persistence-32-tck-results-for-openjpa-430">Jakarta Persistence 3.2 TCK Results for OpenJPA 4.3.0</h1>
-<p>The Jakarta Persistence 3.2 TCK run for Apache OpenJPA 4.3.0 finished without failures or errors on PostgreSQL, MySQL,
-MariaDB, Microsoft SQL Server, Oracle and Apache Derby.</p>
+<p>Apache OpenJPA 4.3.0 passes the Jakarta Persistence 3.2 TCK on PostgreSQL, MySQL, MariaDB, Microsoft SQL Server,
+Oracle and Apache Derby.</p>
 <h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permalink">&para;</a></h2>
 <ul>
 <li>Product: Apache OpenJPA 4.3.0, <a href="downloads.html">downloads</a></li>
@@ -172,12 +172,13 @@ MariaDB, Microsoft SQL Server, Oracle and Apache Derby.</p>
   <a href="https://download.eclipse.org/jakartaee/persistence/3.2/jakarta-persistence-tck-3.2.0.zip">jakarta-persistence-tck-3.2.0.zip</a>,
   SHA-256 <code>db74101c3f52f737f57804271ea9c845cb1941f2a0685284c54c4ad4fa1f05c7</code></li>
 <li>TCK challenges: none</li>
-<li>Tested commit: <a href="https://github.com/apache/openjpa/commit/f49d7302d58ceb6fc65eca17798f5442bcad03cf"><code>f49d7302d</code></a> on the
-  release branch, built as <code>4.3.0-SNAPSHOT</code> (see <a href="#notes">Notes</a>)</li>
-<li>Runner: <code>openjpa-integration/tck/run-tck32.sh</code> of the tested commit, GlassFish 8.0.0</li>
+<li>Tested version: OpenJPA 4.3.0, built with Java 21 from the
+  <a href="https://github.com/apache/openjpa/tree/4.3.0">4.3.0 tag</a> (commit
+  <a href="https://github.com/apache/openjpa/commit/5608b632ccdc57aa916de4dc0888b4a38272868c"><code>5608b632c</code></a>)</li>
+<li>Runner: <code>openjpa-integration/tck/run-tck32.sh</code> of the 4.3.0 tag, GlassFish 8.0.0</li>
 <li>Java: Azul Zulu 21.0.13+1.2 (OpenJDK)</li>
 <li>OS: Ubuntu 26.04.1 LTS, x86_64 (GitHub-hosted runner, image <code>ubuntu-26.04</code> 20261214.36.1)</li>
-<li>Run: 2026-12-27, one full TCK run per database, <a href="https://github.com/apache/openjpa/actions/runs/52123889094">GitHub Actions run 52123889094</a></li>
+<li>Run: 2026-12-30, one full TCK run per database, <a href="https://github.com/apache/openjpa/actions/runs/52776519524">GitHub Actions run 52776519524</a></li>
 </ul>
 <h2 id="results">Results<a class="headerlink" href="#results" title="Permalink">&para;</a></h2>
 <p>Each run has 2134 tests. The 4 skipped tests are the same on every database.</p>
@@ -201,7 +202,7 @@ MariaDB, Microsoft SQL Server, Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52123889094/job/161174889025">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669229">job</a></td>
 </tr>
 <tr>
 <td>MySQL</td>
@@ -210,7 +211,7 @@ MariaDB, Microsoft SQL Server, Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52123889094/job/161174889053">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669113">job</a></td>
 </tr>
 <tr>
 <td>MariaDB</td>
@@ -219,7 +220,7 @@ MariaDB, Microsoft SQL Server, Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52123889094/job/161174889107">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669178">job</a></td>
 </tr>
 <tr>
 <td>Apache Derby</td>
@@ -228,7 +229,7 @@ MariaDB, Microsoft SQL Server, Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52123889094/job/161174889038">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669260">job</a></td>
 </tr>
 <tr>
 <td>Microsoft SQL Server</td>
@@ -237,7 +238,7 @@ MariaDB, Microsoft SQL Server, Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52123889094/job/161174889027">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669154">job</a></td>
 </tr>
 <tr>
 <td>Oracle Database Free</td>
@@ -246,7 +247,7 @@ MariaDB, Microsoft SQL Server, Oracle and Apache Derby.</p>
 <td>0</td>
 <td>0</td>
 <td>4</td>
-<td><a href="https://github.com/apache/openjpa/actions/runs/52123889094/job/161174889041">job</a></td>
+<td><a href="https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669140">job</a></td>
 </tr>
 </tbody>
 </table>
@@ -254,10 +255,6 @@ MariaDB, Microsoft SQL Server, Oracle and Apache Derby.</p>
 a sequence return without testing anything; the TCK counts them as passed.</p>
 <h2 id="notes">Notes<a class="headerlink" href="#notes" title="Permalink">&para;</a></h2>
 <ul>
-<li>The run tested the commit from which the release was prepared, not the released jar. Between this commit and the
-  <a href="https://github.com/apache/openjpa/tree/4.3.0">4.3.0 tag</a> only <code>pom.xml</code> files, <code>CHANGES.txt</code> and
-  <code>RELEASE-NOTES.html</code> changed
-  (<a href="https://github.com/apache/openjpa/compare/f49d7302d58ceb6fc65eca17798f5442bcad03cf...4.3.0">comparison</a>).</li>
 <li>The databases ran in Docker on the runner (images <code>postgres:15</code>, <code>mysql:8.4.8</code>, <code>mariadb:12.3</code>,
   <code>mcr.microsoft.com/mssql/server:2017-CU12-ubuntu</code>, <code>gvenzl/oracle-free:23-slim</code>); Derby is the network server
   bundled with GlassFish.</li>
