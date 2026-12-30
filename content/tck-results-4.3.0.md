@@ -7,6 +7,7 @@ Oracle and Apache Derby.
 
 ## Summary
 
+- Organization: [The Apache Software Foundation](https://www.apache.org/)
 - Product: Apache OpenJPA 4.3.0, [downloads](downloads.html)
 - Specification: [Jakarta Persistence 3.2](https://jakarta.ee/specifications/persistence/3.2/)
 - TCK: Jakarta Persistence TCK 3.2.0,
@@ -23,16 +24,17 @@ Oracle and Apache Derby.
 
 ## Results
 
-Each run has 2134 tests. The 4 skipped tests are the same on every database.
+Each run has 2135 tests: 2134 in the first step of the TCK (`persistence-tests-1`) and 1 in the second
+(`persistence-tests-2`). The 4 skipped tests are the same on every database.
 
 | Database | Version | Passed | Failed | Errors | Skipped | Log |
 |---|---|---|---|---|---|---|
-| PostgreSQL | 15.20 | 2130 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669229) |
-| MySQL | 8.4.8 | 2130 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669113) |
-| MariaDB | 12.3.4 | 2130 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669178) |
-| Apache Derby | 10.17.1.0 (network server) | 2130 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669260) |
-| Microsoft SQL Server | 2017 CU12 (14.0.3045.24) | 2130 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669154) |
-| Oracle Database Free | 23.26.4.0.0 | 2130 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669140) |
+| PostgreSQL | 15.20 | 2131 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669229) |
+| MySQL | 8.4.8 | 2131 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669113) |
+| MariaDB | 12.3.4 | 2131 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669178) |
+| Apache Derby | 10.17.1.0 (network server) | 2131 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669260) |
+| Microsoft SQL Server | 2017 CU12 (14.0.3045.24) | 2131 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669154) |
+| Oracle Database Free | 23.26.4.0.0 | 2131 | 0 | 0 | 4 | [job](https://github.com/apache/openjpa/actions/runs/52776519524/job/163361669140) |
 
 MySQL has no sequences, so the run on MySQL sets `db.supports.sequence=false`. With this setting 11 TCK tests that need
 a sequence return without testing anything; the TCK counts them as passed.
