@@ -13,14 +13,14 @@ Released binaries can also by accessed from Maven Central Repositories adding th
     <dependency>
         <groupId>org.apache.openjpa</groupId>
         <artifactId>openjpa-all</artifactId>
-        <version>4.2.0</version>
+        <version>4.3.0</version>
     </dependency>
  
  
 
 If you wish to use a STAGING version, you must point your pom.xml
 to the repository at <https://repository.apache.org/content/groups/staging/>. 
-An example pom.xml that will use the 4.2.0 release is as follows:
+An example pom.xml that will use the 4.3.0 release is as follows:
 
 
     <?xml version="1.0" encoding="UTF-8"?>
@@ -41,7 +41,7 @@ An example pom.xml that will use the 4.2.0 release is as follows:
     	<dependency>
     	    <groupId>org.apache.openjpa</groupId>
     	    <artifactId>openjpa-all</artifactId>
-    	    <version>4.2.0</version>
+    	    <version>4.3.0</version>
     	</dependency>
         </dependencies>
     </project>
@@ -56,8 +56,8 @@ as follows:
 ----
 > **Update Version**
 >
->In the example below replace 4.3.0-SNAPSHOT with the version you wish to
-use. Ex. 4.2.0
+>In the example below replace 4.4.0-SNAPSHOT with the version you wish to
+use. Ex. 4.3.0
 ----
 
     <?xml version="1.0" encoding="UTF-8"?>
@@ -78,7 +78,7 @@ use. Ex. 4.2.0
     	<dependency>
     	    <groupId>org.apache.openjpa</groupId>
     	    <artifactId>openjpa-all</artifactId>
-    	    <version>4.3.0-SNAPSHOT</version>
+    	    <version>4.4.0-SNAPSHOT</version>
     	</dependency>
         </dependencies>
     </project>

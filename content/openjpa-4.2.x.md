@@ -2,7 +2,7 @@ Title: OpenJPA 4.2.X
 
 # OpenJPA 4.2.x
 
-The Apache OpenJPA community is currently mainly working on Apache OpenJPA 4.2.x.
+OpenJPA 4.2.x is superseded by [OpenJPA 4.3.x](openjpa-4.3.x.html), which also implements Jakarta Persistence 3.2.
 
 This distribution implements the Jakarta Persistence API 3.2. OpenJPA 4.2.0 passes the Jakarta Persistence 3.2
 TCK on PostgreSQL, MySQL, MariaDB, Microsoft SQL Server, Oracle and Apache Derby; see the

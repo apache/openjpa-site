@@ -16,23 +16,61 @@ For information on obtaining OpenJPA binaries, see the [Obtaining](obtaining.htm
  page. For information on building OpenJPA from source, see the [Building](building.html)
  page.
 
-## Official OpenJPA 4.2 Releases
+Older releases are in the [Archived Releases](#archived-releases) section.
 
-### 4.2.x Releases
+## Official OpenJPA 4.3 Releases
+
+### 4.3.x Releases
+
+<table class="table table-striped">
+<tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
+<tr><td class="border"> OpenJPA 4.3.0 Binary </td>
+    <td class="border"> <a href="https://www.apache.org/dyn/closer.lua/openjpa/4.3.0/apache-openjpa-4.3.0-binary.zip">apache-openjpa-4.3.0-binary.zip</a></td>
+    <td class="border"> Dec 30 2026 </td>
+    <td class="border"> <a href="https://downloads.apache.org/openjpa/4.3.0/apache-openjpa-4.3.0-binary.zip.sha512">sha512</a></td>
+    <td class="border"> <a href="https://downloads.apache.org/openjpa/4.3.0/apache-openjpa-4.3.0-binary.zip.asc">PGP</a></td>
+</tr>
+<tr><td class="border"> OpenJPA 4.3.0 Source </td>
+    <td class="border"> <a href="https://www.apache.org/dyn/closer.lua/openjpa/4.3.0/openjpa-parent-4.3.0-source-release.zip">openjpa-parent-4.3.0-source-release.zip</a></td>
+    <td class="border"> Dec 30 2026 </td>
+    <td class="border"> <a href="https://downloads.apache.org/openjpa/4.3.0/openjpa-parent-4.3.0-source-release.zip.sha512">sha512</a></td>
+    <td class="border"> <a href="https://downloads.apache.org/openjpa/4.3.0/openjpa-parent-4.3.0-source-release.zip.asc">PGP</a></td>
+</tr>
+<tr><td class="border"> OpenJPA 4.3.0 Release Notes </td>
+    <td class="border"> <a href="https://openjpa.apache.org/builds/4.3.0/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
+    <td class="border"> Dec 30 2026 </td>
+    <td class="border"> </td><td class="border"> </td>
+</tr>
+<tr><td class="border"> OpenJPA 4.3.0 TCK Results </td>
+    <td class="border"> <a href="tck-results-4.3.0.html">Jakarta Persistence 3.2 TCK</a></td>
+    <td class="border"> Dec 30 2026 </td>
+    <td class="border"> </td><td class="border"> </td>
+</tr>
+</table>
+
+
+## Archived Releases
+
+The releases below are superseded by the current release and are listed for reference. Their files are served from the
+[Apache archive](https://archive.apache.org/dist/openjpa/). New applications should use the current release.
+
+### Official OpenJPA 4.2 Releases
+
+#### 4.2.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
 <tr><td class="border"> OpenJPA 4.2.0 Binary </td>
-    <td class="border"> <a href="https://www.apache.org/dyn/closer.lua/openjpa/4.2.0/apache-openjpa-4.2.0-binary.zip">apache-openjpa-4.2.0-binary.zip</a></td>
+    <td class="border"> <a href="https://archive.apache.org/dist/openjpa/4.2.0/apache-openjpa-4.2.0-binary.zip">apache-openjpa-4.2.0-binary.zip</a></td>
     <td class="border"> Nov 20 2026 </td>
-    <td class="border"> <a href="https://downloads.apache.org/openjpa/4.2.0/apache-openjpa-4.2.0-binary.zip.sha512">sha512</a></td>
-    <td class="border"> <a href="https://downloads.apache.org/openjpa/4.2.0/apache-openjpa-4.2.0-binary.zip.asc">PGP</a></td>
+    <td class="border"> <a href="https://archive.apache.org/dist/openjpa/4.2.0/apache-openjpa-4.2.0-binary.zip.sha512">sha512</a></td>
+    <td class="border"> <a href="https://archive.apache.org/dist/openjpa/4.2.0/apache-openjpa-4.2.0-binary.zip.asc">PGP</a></td>
 </tr>
 <tr><td class="border"> OpenJPA 4.2.0 Source </td>
-    <td class="border"> <a href="https://www.apache.org/dyn/closer.lua/openjpa/4.2.0/openjpa-parent-4.2.0-source-release.zip">openjpa-parent-4.2.0-source-release.zip</a></td>
+    <td class="border"> <a href="https://archive.apache.org/dist/openjpa/4.2.0/openjpa-parent-4.2.0-source-release.zip">openjpa-parent-4.2.0-source-release.zip</a></td>
     <td class="border"> Nov 20 2026 </td>
-    <td class="border"> <a href="https://downloads.apache.org/openjpa/4.2.0/openjpa-parent-4.2.0-source-release.zip.sha512">sha512</a></td>
-    <td class="border"> <a href="https://downloads.apache.org/openjpa/4.2.0/openjpa-parent-4.2.0-source-release.zip.asc">PGP</a></td>
+    <td class="border"> <a href="https://archive.apache.org/dist/openjpa/4.2.0/openjpa-parent-4.2.0-source-release.zip.sha512">sha512</a></td>
+    <td class="border"> <a href="https://archive.apache.org/dist/openjpa/4.2.0/openjpa-parent-4.2.0-source-release.zip.asc">PGP</a></td>
 </tr>
 <tr><td class="border"> OpenJPA 4.2.0 Release Notes </td>
     <td class="border"> <a href="https://openjpa.apache.org/builds/4.2.0/apache-openjpa/RELEASE-NOTES.html">RELEASE-NOTES.html</a></td>
@@ -47,9 +85,9 @@ For information on obtaining OpenJPA binaries, see the [Obtaining](obtaining.htm
 </table>
 
 
-## Official OpenJPA 4.1 Releases
+### Official OpenJPA 4.1 Releases
 
-### 4.1.x Releases
+#### 4.1.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -90,9 +128,9 @@ For information on obtaining OpenJPA binaries, see the [Obtaining](obtaining.htm
 </table>
 
 
-## Official OpenJPA 4.0 Releases
+### Official OpenJPA 4.0 Releases
 
-### 4.0.x Releases
+#### 4.0.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -131,12 +169,12 @@ For information on obtaining OpenJPA binaries, see the [Obtaining](obtaining.htm
 </tr>
 </table>
 
-## Official OpenJPA 3.x Releases
+### Official OpenJPA 3.x Releases
 
 These releases raised the minimum Java version to Java 8 and implement most of
 [JSR-338 Java Persistence 2.2](https://jcp.org/en/jsr/detail?id=338) features.
 
-### 3.2.x Releases
+#### 3.2.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -159,7 +197,7 @@ These releases raised the minimum Java version to Java 8 and implement most of
 </tr>
 </table>
 
-### 3.1.x Releases
+#### 3.1.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -182,7 +220,7 @@ These releases raised the minimum Java version to Java 8 and implement most of
 </tr>
 </table>
 
-### 3.0.x Releases
+#### 3.0.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -205,12 +243,12 @@ These releases raised the minimum Java version to Java 8 and implement most of
 </tr>
 </table>
 
-## Official OpenJPA 2.x Releases
+### Official OpenJPA 2.x Releases
 
 These releases implement the [JSR-317 Java Persistence 2.0](https://jcp.org/en/jsr/detail?id=317)
  specification and pass the JPA 2.0 TCK.
 
-### 2.4.x Releases
+#### 2.4.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -267,7 +305,7 @@ These releases implement the [JSR-317 Java Persistence 2.0](https://jcp.org/en/j
 </tr>
 </table>
 
-### 2.3.x Releases
+#### 2.3.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -290,7 +328,7 @@ These releases implement the [JSR-317 Java Persistence 2.0](https://jcp.org/en/j
 </tr>
 </table>
 
-### 2.2.x Releases
+#### 2.2.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -346,7 +384,7 @@ These releases implement the [JSR-317 Java Persistence 2.0](https://jcp.org/en/j
 </tr>
 </table>
 
-### 2.1.x Releases
+#### 2.1.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -386,7 +424,7 @@ These releases implement the [JSR-317 Java Persistence 2.0](https://jcp.org/en/j
 </tr>
 </table>
 
-### 2.0.x Releases
+#### 2.0.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Checksum </th><th> Signatures </th></tr>
@@ -427,12 +465,12 @@ These releases implement the [JSR-317 Java Persistence 2.0](https://jcp.org/en/j
 </table>
 
 
-## Official OpenJPA 1.x Releases
+### Official OpenJPA 1.x Releases
 
 These releases implement the [JSR-220 Java Persistence 1.0](https://jcp.org/en/jsr/detail?id=220)
  specification and pass the Sun JPA 1.0b Technology Compatibility Kit.
 
-### 1.2.x Releases
+#### 1.2.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Signatures </th><th> Release Notes </th></tr>
@@ -486,7 +524,7 @@ These releases implement the [JSR-220 Java Persistence 1.0](https://jcp.org/en/j
 </tr>
 </table>
 
-### 1.1.x Releases
+#### 1.1.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Signatures </th><th> Release Notes </th></tr>
@@ -504,7 +542,7 @@ These releases implement the [JSR-220 Java Persistence 1.0](https://jcp.org/en/j
 </tr>
 </table>
 
-### 1.0.x Releases
+#### 1.0.x Releases
 
 <table class="table table-striped">
 <tr><th> </th><th> Download </th><th> Release Date </th><th> Signatures </th><th> Release Notes </th></tr>
@@ -578,12 +616,12 @@ OpenJPA jar is self-describing and after downloading a release, you can find out
 
 which will print the version and revision numbers, for example:
 
-    OpenJPA 4.2.0
-    version id: openjpa-4.2.0-rfe379a8
-    Apache git revision: fe379a8
+    OpenJPA 4.3.0
+    version id: openjpa-4.3.0-r5608b63
+    Apache git revision: 5608b63
 
-which designates that the 4.2.0 release includes Apache git revision
-*fe379a8* as the latest.
+which designates that the 4.3.0 release includes Apache git revision
+*5608b63* as the latest.
 
 ## Verifying Releases
 
