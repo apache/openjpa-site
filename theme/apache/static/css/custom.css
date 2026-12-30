@@ -368,6 +368,14 @@ h4:hover .headerlink, h5:hover .headerlink, h6:hover .headerlink { opacity: 1; }
   border-radius: 2rem;
   padding: 0.15rem 0.6rem;
 }
+.spec-item a.spec-badge-tck {
+  font-weight: 700;
+  color: #0f5132;
+  background: #d1e7dd;
+  border-color: #198754;
+  text-decoration: none;
+}
+.spec-item a.spec-badge-tck:hover { text-decoration: underline; }
 
 /* ============================================================================
  * Homepage: events and news feed
